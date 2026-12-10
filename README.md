@@ -2,27 +2,27 @@
 <img src="./images/logo.png" alt="icon" width="50px"/>
 <h1 align="center">GPT-API-ChatKore</h1>
 
-支持 gpt-4-turbo / gpt-4o / dall-e-3 / gpt-4.1 / audio / embeddings  
+支持 OpenAI、Claude、Gemini等主流大语言模型 
 chatkore本意即为开发者提供优质稳定的OpenAI相关的API调用接口，方便国内用户使用各类开源ChatGPT项目或者AI领域的库的使用。  
 有任何问题请加QQ群联系客服：群号[742077418](http://qm.qq.com/cgi-bin/qm/qr?_wv=1027&k=tUZP9cQ-wRDjYNMwZjvs7maNyixcIYB5&authKey=dzF1K7fXUdg%2BMf8zLoPp9L%2F9bvhkoVpyWQoZoEFW0WLeinAmx2OOHBGZfqAjrikl&noverify=0&group_code=742077418)  
 官网：[https://www.chatkore.com](https://www.chatkore.com)  
-API文档：[chatkore API文档](https://chatkore.apifox.cn)  
-免部署版网页端现已上线：[AI对话机器人-chatkore](https://liao.chatkore.com)，支持GPT3.5和GPT4切换，GPT4没有每3小时25条消息限制。无需代理，国内网络即可体验，注册即送100积分。  
+API文档：[chatkore API文档](https://chatkore.apifox.cn)   
 example中的详细说明请关注：  
 知乎号：[chatkore](https://www.zhihu.com/people/2f25274935e6eb5be025ccf0abb1d724 "chatkore知乎号")  
 头条号：[chatkore](https://profile.zjurl.cn/rogue/ugc/profile/?version_code=9.4.1&version_name=90401&user_id=4146953757669309&media_id=1665904070450180&request_source=1&active_tab=dongtai&device_id=65&app_name=news_article&share_token=8A0BC5FD-68F6-4982-A223-41BEE00B6BD9&tt_from=mobile_qq&utm_source=mobile_qq&utm_medium=toutiao_ios&utm_campaign=client_share "chatkore头条号")  
 
 </div>
 
-### 相比OpenAI的主要优势
+### 主要优势
 - 国内动态加速，直连无需代理。
 - 可以用支付宝付款，没有封号风险。
-- 支持GPT4，并且没有每3小时25条消息的限制。
-- 兼容OpenAI接口格式，可以做到平替。支持vscode插件，支持autoGPT，agentGPT。API用法也可参考[官方文档](https://platform.openai.com/docs/api-reference/introduction)
+- 支持多家大语言模型，并且没有每3小时25条消息的限制。
+- 兼容OpenAI接口格式，可以做到平替。支持vscode插件，支持codex，Claude code，Gemini cli, cursor，autoGPT，agentGPT。API用法也可参考[官方文档](https://platform.openai.com/docs/api-reference/introduction)
 - 无最低消费金额与最低充值金额，可以作为本地测试开发的完美替代品。
 - 新增对Embeddings支持，可以用接口运行AutoGPT等应用。
 
 ### 变更日志
+2026-12-10: 支持gpt6, claude5, gemini4, 支持codex，Claude code，Gemini cli, cursor接入  
 2025-08-08: 支持gpt-5, gpt-5-mini, gpt-5-nano模型  
 2025-07-12: 支持claude-sonnet-4, gemini-2.5-pro, grok-4模型  
 2025-04-15: 支持o3, gpt-4.1, gpt-4.1-mini模型  
