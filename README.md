@@ -22,6 +22,7 @@ example中的详细说明请关注：
 - 新增对Embeddings支持，可以用接口运行AutoGPT等应用。
 
 ### 变更日志
+2026-12-30: 渠道更新，价格大幅下降，3元可充值1美元  
 2026-12-10: 支持gpt6, claude5, gemini4, 支持codex，Claude code，Gemini cli, cursor接入  
 2025-08-08: 支持gpt-5, gpt-5-mini, gpt-5-nano模型  
 2025-07-12: 支持claude-sonnet-4, gemini-2.5-pro, grok-4模型  
