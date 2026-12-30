@@ -17,7 +17,7 @@ example中的详细说明请关注：
 ### 主要优势
 - 国内动态加速，直连无需代理。
 - 可以用支付宝付款，没有封号风险。
-- 支持多家大语言模型，并且没有每3小时25条消息的限制。
+- 支持多家大语言模型，并且没有5小时和每周的额度的限制。
 - 兼容OpenAI接口格式，可以做到平替。支持vscode插件，支持codex，Claude code，Gemini cli, cursor，autoGPT，agentGPT。API用法也可参考[官方文档](https://platform.openai.com/docs/api-reference/introduction)
 - 无最低消费金额与最低充值金额，可以作为本地测试开发的完美替代品。
 - 新增对Embeddings支持，可以用接口运行AutoGPT等应用。
